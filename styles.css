@@ -4,7 +4,8 @@
 }
 
 :root {
-    --light-blue: rgba(0, 163, 255, 1);
+    --main-color: rgba(0, 163, 255, 1);
+    --light-grey: rgba(99, 114, 125, 0.18);
     font-family: Roboto;
 }
 
@@ -19,7 +20,7 @@ body {
     height: 100vh;
 }
 
-h1, h2 {
+h1, h2, h3, p {
   margin: 0;  
 }
 
@@ -28,7 +29,7 @@ h1, h2 {
     grid-area: 1 / 1 / 3 / 2;
     display: grid;
     grid-template-rows: 125px 325px 200px;
-    background-color: var(--light-blue);
+    background-color: var(--main-color);
 }
 
 .side-bar-container {
@@ -58,9 +59,55 @@ h1, h2 {
 
 #header {
     grid-area: 1 / 2 / 2 / 3;
+    display: grid;
+    grid-template-rows: 1fr 2fr;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 100px;
+}
+
+.header-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+input {
+    border: none;
+    border-radius: 10px;
+    height: 25px;
+    width: 600px;
+    background-color: var(--light-grey);
+}
+
+#profile-image {
+    height: 100px;
+    width: 100px;
+}
+
+#header-text {
+    display: flex;
+    flex-direction: column;
+}
+
+#header-text h2 {
+    font-size: 28px;
+}
+
+button {
+    border: none;
+    border-radius: 25px;
+    height: 45px;
+    width: 100px;
+    font-weight: bold;
+    background-color: var(--main-color);
+    color: rgb(255, 255, 255);
 }
 
 #main-content {
     grid-area: 2 / 2 / 3 / 3;
-    background-color: rgba(99, 114, 125, 0.18);
+    background-color: var(--light-grey);
 }
